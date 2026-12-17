@@ -1,0 +1,8 @@
+{
+  "name": "Onion Post Tension Solution (ONION PTS)",
+  "description": "Post-tensioned concrete slab design, materials supply, and on-site execution in Alexandria, Egypt. 110,000 m² of PT slabs executed through 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
