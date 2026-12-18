@@ -746,7 +746,7 @@ export default function App() {
                 </a>
 
                 <a
-                  href="https://onionpts.com/assets/documents/onion-PTS-Profile.pdf"
+                  href={`${import.meta.env.BASE_URL}assets/aistudio/onion-PTS-Profile_8c6e5dd0.pdf`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 min-h-[44px] px-5 py-3 rounded-lg border border-amber-400/40 hover:border-amber-300 text-[#FAF5EF] hover:text-amber-200 font-semibold text-sm sm:text-base transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
