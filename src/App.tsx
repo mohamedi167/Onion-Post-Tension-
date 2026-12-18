@@ -205,6 +205,8 @@ export default function App() {
     }, 850);
   }, []);
 
+  const logoSrc = `${import.meta.env.BASE_URL}assets/aistudio/ONION-LOGO-V21-1_db486086.png`;
+
   return (
     <div ref={mainRef} className="relative min-h-screen bg-[#0D0A0F] text-[#FAF5EF]">
       {/* Golden Hour Sunset Atmospheric Underlay + Blueprint Grid */}
@@ -236,7 +238,7 @@ export default function App() {
           ].map((clip, i) => (
             <img
               key={i}
-              src="/assets/aistudio/ONION-LOGO-V21-1_db486086.png"
+              src={logoSrc}
               alt={i === 2 ? t.brandFull : ''}
               aria-hidden={i !== 2}
               style={{ clipPath: clip }}
@@ -747,59 +749,19 @@ export default function App() {
                   href="https://onionpts.com/assets/documents/onion-PTS-Profile.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 min-h-[44px] px-5 py-3 rounded-lg border border-amber-400/40 hover:border-amber-300 text-[#FAF5EF] hover:text-amber-200 font-semibold text-sm transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                  className="inline-flex items-center gap-2 min-h-[44px] px-5 py-3 rounded-lg border border-amber-400/40 hover:border-amber-300 text-[#FAF5EF] hover:text-amber-200 font-semibold text-sm sm:text-base transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
                 >
-                  <FileText className="w-4 h-4 text-amber-400 shrink-0" />
+                  <FileText className="w-4 h-4 shrink-0" />
                   <span>{t.contact.profileButton}</span>
                   <ArrowUpRight className="w-4 h-4 shrink-0" />
-                </a>
-
-                <a
-                  href="/assets/aistudio/onion-PTS-Profile_8c6e5dd0.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 min-h-[44px] px-3 py-3 text-[#CBB9AC] hover:text-amber-300 text-sm font-medium transition-colors whitespace-nowrap shrink-0"
-                >
-                  <span>{t.contact.profileLocalLabel}</span>
                 </a>
               </div>
             </div>
 
-            <div className="hidden lg:block min-h-[380px]" aria-hidden="true" />
+            <div className="hidden lg:block min-h-[360px]" aria-hidden="true" />
           </div>
         </section>
       </main>
-
-      {/* 8. FOOTER */}
-      <footer className="relative z-10 border-t border-amber-200/15 py-8">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-[#CBB9AC] open-text-scrim">
-          <div className="flex items-center gap-3">
-            <span className="w-8 h-8 flex items-center justify-center shrink-0">
-              <img
-                src="/assets/aistudio/ONION-LOGO-V21-1_db486086.png"
-                alt="Onion Post Tension Solution"
-                className="w-full h-full object-contain onion-logo-illuminated"
-                referrerPolicy="no-referrer"
-              />
-            </span>
-            <span className="font-semibold text-white">{t.brandFull}</span>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-4">
-            <a
-              href="mailto:info@onionpts.com"
-              className="hover:text-amber-300 transition-colors"
-              dir="ltr"
-            >
-              info@onionpts.com
-            </a>
-            <span className="text-amber-500/40" aria-hidden="true">
-              ·
-            </span>
-            <span>{t.footer.copyright}</span>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
